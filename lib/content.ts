@@ -190,7 +190,7 @@ export const PLAN_HEADING = {
   eyebrow: "Early access · limited founding family slots",
   title: "Care Plan – Both Parents",
   kicker: "We'll hold their hand while you're away.",
-  lead: "One family plan that covers both parents: one 2-hour visit every week (4 visits, 8 hours a month) and a written report after each visit. Joining offer: 2 extra hours free in your first month.",
+  lead: "One family plan that covers both parents: one 2-hour visit every week (4 visits, 8 hours a month) and a written report after each visit. ",
 };
 
 export type PricingTier = {
@@ -222,8 +222,7 @@ export const PRICING: PricingTier[] = [
     unit: "* / month",
     bullets: [
       { text: "One 2-hour visit every week ", strong: "(8 hours a month)" },
-      { text: "", strong: "Covers both parents" },
-      { text: "2 extra hours free in your first month" },
+      { text: "", strong: "Covers both parents" },      
       { text: "A written report after every visit" },
       { text: "", strong: "No lock-in" },
     ],
@@ -282,10 +281,6 @@ export const PLAN_INCLUDED = [
   {
     title: "Extra visits",
     body: "₹499* for each extra 2-hour visit, for members, whenever you need one.",
-  },
-  {
-    title: "Joining offer",
-    body: "2 extra hours free in your first month.",
   },
   {
     title: "Assistance outside service hours",
@@ -523,7 +518,7 @@ export const FAQS = [
   },
   {
     q: "How much does it cost?",
-    a: "₹2,999* per month, ₹2,749* per month on an auto-renewing subscription, or ₹7,999* for 3 months, for both parents. *GST, where applicable, is added. Every plan includes one 2-hour visit a week (8 hours a month), with 2 extra hours free in your first month, extra visits at ₹499* each for members, assistance outside service hours if needed, and a written report after every visit. Medicines, doctors' and laboratory fees are charged at actual cost.",
+    a: "₹2,999* per month, ₹2,749* per month on an auto-renewing subscription, or ₹7,999* for 3 months, for both parents. *GST, where applicable, is added. Every plan includes one 2-hour visit a week (8 hours a month), extra visits at ₹499* each for members, assistance outside service hours if needed, and a written report after every visit. Medicines, doctors' and laboratory fees are charged at actual cost.",
   },
   {
     q: "What counts as a visit?",
