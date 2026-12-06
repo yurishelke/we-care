@@ -301,8 +301,7 @@ export const PLAN_NOT_INCLUDED =
 
 /* Free-visit sentence from plan.mhtml intentionally omitted (business override). */
 export const PLAN_FOOTNOTES = [
-  "Fees are payable in advance by UPI or bank transfer. Medicines, doctors' and laboratory fees, and any cab or ambulance for your parent, are charged at actual cost, with receipts. Our travel within Nagpur city is included.",
-  "* GST, where applicable, will be added to these fees at the prevailing rate.",
+  "Fees are payable in advance by UPI, Net Banking, Credit/Debit Card, or Wallet.",
 ];
 
 /* ——— our promise (#promise) ——— */
