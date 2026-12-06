@@ -116,6 +116,14 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     /* motion class is added pre-hydration by the head script */
     <html lang="en" className={`${dmSans.variable} h-full antialiased`} suppressHydrationWarning>
       <head>
+        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TGNXHPCV"></script>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer = window.dataLayer || [];
+                    function gtag(){dataLayer.push(arguments);}
+                    gtag('js', new Date());`,
+          }}
+        />
         <script dangerouslySetInnerHTML={{ __html: motionScript }} />
         <script
           type="application/ld+json"
